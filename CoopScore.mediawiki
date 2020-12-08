@@ -1,0 +1,22 @@
+'''CoopScore''' (commonly described as ''GoodPoints'') is, effectively, a Social Scoring system. However, is nothing like a Social Scoring by a government, because its purpose to be pro-community, and localist, not pro-status quo or pro-central government. '''Even so, never forget about [[POSIWID|https://en.wikipedia.org/wiki/POSIWID]]'''
+
+Some basic, initial ideas about CoopScore:
+
+* Score expires at 6 months.
+* Score is stored numerically, however, it is publicly reported as GRAY(no enough info), GREEN, YELLOW and RED
+* Having a green score AND a good reputation will allow you to SELL some services. This will allow for the best participants (that combine both ''technical prowess'' in urban farming and ''solidarity'') to help others to become good at urban farming in a sustainable way. This "selling" and advertising will be controlled to reduce spamming and be as helpful as possible. If you see someone selling something for money, you can be sure this seller is a good actor in the system.
+
+To see what gives or takes score, see the article [[Economy]].
+
+
+
+Other "similar" social scoring systems:
+* NBR: https://copiosis.com/questions-answers/
+* Ratings: https://help.olioex.com/article/134-ratings-explained
+
+
+<hr/>
+
+'''Personally note: I (akazamen) despise any social scoring system like the ones by the Chinese government. Even if I think that the Chinese government eventually will replace or complement currency with this scoring system (hence reducing the relevance of a monetary system), it is still a tool for oppression. ''Control is not the same as oppression''.'''
+
+
