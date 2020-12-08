@@ -1,0 +1,6 @@
+The idea is to avoid the creation of a market. Things have not value of interchange. Instead, what we value is actual work, human work, and efforts. For this, we have a table that describes a scoring system, called internally [[CoopScore]], and publicly ''GoodPoints''. 
+
+The scoring table is hardcoded in the class CoopScore, as follows:
+
+(Please note that this scoring table will be changing depending to the evolution of the project)
+
