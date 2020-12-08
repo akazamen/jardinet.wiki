@@ -65,3 +65,6 @@ The app has been tested on Windows/amd64, Linux/amd64 and Linux/arm64. It will p
 
 ===Central hub structure===
 Not designed yet
+
+==Smartphone app==
+Nothing presentable yet. Help needed!
