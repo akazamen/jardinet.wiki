@@ -1,0 +1,8 @@
+In a '''Cellar''' you can have
+
+* [[Requisite]]s
+* [[Product]]s
+
+So, if you have some fertilized, you will store them in the cellar. If you harvest some [[product]], like tomatoes, seeds, or others, you will store them in the cellar too.
+
+It does not need to reflect a physical cellar. For example, you most certainly wont store your harvested tomatoes together with sacks of fertilizers: you will use two separate locations for this. But in the system, this represents a cellar nonetheless. 
