@@ -23,3 +23,35 @@ Jardinet is a system designed to help people control their farms and share the p
 ** [[SpecimenByGarden]]
 ** [[StockByCellar]]
 ** [[Container]]
+
+==Architecture==
+The idea is to have a network of independent Jardinet servers. You will be able to install the service in your own machine if you want, and the smartphone app will be able to find it.
+
+<pre>
+
+                                                                 +-------------+
+    +------------------------------------------------------------+             |
+    |                                                            |             |
++---v-------+         +---------+        +---------+             |  JARDINET   |
+|           |         |         |        |         |             |  APP        |
+|  Jardinet |         | Jardinet|        | Jardinet|             |             |
+|           |         |         |        |         |             | Connected   |
+|           |         |         |        |         |             | to          |
+| Server A  |         | Server B|        | Server C|             | A and C     |
+|           |         |         |        |         |             |             |
+|           |         |         |        |         |             |             |
+|           |         |         |        |         +<------------+             |
+|           |         |         |        |         |             +------+------+
++--+--------+         +-+-------+        ++--------+                    |
+   |                    |                 |                             |
+   |                    |                 |                             |
+   v                    v                 v                             |
++--+--------------------+-----------------+--------+                    |
+|                                                  |                    |
+|  JARDINET CENTRAL HUB                            |                    |
+|                                                  <--------------------+
+|                                                  |
++--------------------------------------------------+
+
+
+<pre>
