@@ -1,0 +1,1 @@
+In a '''Garden''' you can put some [[specimen]]s for making them grow. This is the most important part of the [[farm]] system.
