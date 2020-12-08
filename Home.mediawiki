@@ -29,27 +29,27 @@ The idea is to have a network of independent Jardinet servers. You will be able 
 
 <pre>
 
-                                                                 +-------------+
-    +------------------------------------------------------------+             |
-    |                                                            |             |
-+---v-------+         +---------+        +---------+             |  JARDINET   |
-|           |         |         |        |         |             |  APP        |
-|  Jardinet |         | Jardinet|        | Jardinet|             |             |
-|           |         |         |        |         |             | Connected   |
-|           |         |         |        |         |             | to          |
-| Server A  |         | Server B|        | Server C|             | A and C     |
-|           |         |         |        |         |             |             |
-|           |         |         |        |         |             |             |
-|           |         |         |        |         +<------------+             |
-|           |         |         |        |         |             +------+------+
-+--+--------+         +-+-------+        ++--------+                    |
-   |                    |                 |                             |
-   |                    |                 |                             |
-   v                    v                 v                             |
-+--+--------------------+-----------------+--------+                    |
-|                                                  |                    |
-|  JARDINET CENTRAL HUB                            |                    |
-|  Helps coordinate use cases that need            <--------------------+
+                                                               +-------------+
+    +----------------------------------------------------------+             |
+    |                                                          |             |
++---v-------+         +---------+        +---------+           |  JARDINET   |
+|           |         |         |        |         |           |  APP        |
+|  Jardinet |         | Jardinet|        | Jardinet|           |             |
+|           |         |         |        |         |           | Connected   |
+|           |         |         |        |         |           | to          |
+| Server A  |         | Server B|        | Server C|           | A and C     |
+|           |         |         |        |         |           |             |
+|           |         |         |        |         |           |             |
+|           |         |         |        |         +<----------+             |
+|           |         |         |        |         |           +------+------+
++--+--------+         +-+-------+        ++--------+                  |
+   |                    |                 |                           |
+   |                    |                 |                           |
+   v                    v                 v                           |
++--+--------------------+-----------------+--------+                  |
+|                                                  |                  |
+|  JARDINET CENTRAL HUB                            |                  |
+|  Helps coordinate use cases that need            <------------------+
 |  participation of many servers                   |
 +--------------------------------------------------+
 </pre>
