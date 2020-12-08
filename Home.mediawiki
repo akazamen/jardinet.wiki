@@ -1,0 +1,24 @@
+Welcome to the jardinet wiki!
+
+Jardinet is a system designed to help people control their farms and share the products with other participants. The idea is to discourage the use of money as much as possible, while at the same time, providing a way to make these communities grow and be sustainable. You can access a better discussion about this in the article [[Economy]], and our position about [[Money]].  
+
+==Main concepts==
+* Organizational : These help to organize the members of the farming community and the goods they share
+** [[Farm]]
+** [[Garden]]
+** [[Cellar]]
+** [[Participant]]
+* Productive : These control and track the plants, the production and the needed supplies.
+** [[Lifecycle]]
+** [[PlantStage]]
+** [[Specimen]]  
+** [[SpecimenActivity]]
+** [[Plant]]
+** [[Product]]
+** [[ProductByStage]]
+** [[Requisite]]
+** [[RequisiteByStage]]
+* Stock : These help track the actual amount of goods available in the system
+** [[SpecimenByGarden]]
+** [[StockByCellar]]
+** [[Container]]
