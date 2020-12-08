@@ -27,6 +27,7 @@ Jardinet is a system designed to help people control their farms and share the p
 ==Architecture==
 The idea is to have a network of independent Jardinet servers. You will be able to install the service in your own server if you want, and the smartphone app will be able to find it.
 
+===Global structure===
 <pre>
 
                                                              +-------------+
@@ -53,3 +54,14 @@ The idea is to have a network of independent Jardinet servers. You will be able 
 |  participation of many servers                   |
 +--------------------------------------------------+
 </pre>
+
+===Server structure===
+Each server should have an open port (by default: 3330 for HTTP, 3331 for HTTPS) and it will require
+
+* dotnet5.0
+* mariadb or mysql (other db backends can be added later if requested, as long as they are supported by dotnet5)
+
+The app has been tested on Windows/amd64, Linux/amd64 and Linux/arm64. It will probably run on many other platforms. Eventually, a docker image will be provided. 
+
+===Central hub structure===
+Not designed yet
