@@ -8,6 +8,7 @@ Jardinet is a system designed to help people control their farms and share the p
 ** [[Garden]]
 ** [[Cellar]]
 ** [[Participant]]
+** [[CoopScore]] (also called ''GoodPoints'')
 * Productive : These control and track the plants, the production and the needed supplies.
 ** [[Lifecycle]]
 ** [[PlantStage]]
