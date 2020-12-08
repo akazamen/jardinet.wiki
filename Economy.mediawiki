@@ -3,4 +3,20 @@ The idea is to avoid the creation of a market. Things have not value of intercha
 The scoring table is hardcoded in the class CoopScore, as follows:
 
 (Please note that this scoring table will be changing depending to the evolution of the project)
-
+<pre>
+        // === POSITIVE SCORES ===
+        public const int CASH = 001;      // Any monetary contribution is 100 times lower than one where you put time and effort 
+        public const int CYPTOCURR = 002; // Crypto is a little better just because fucks up the central banks
+        public const int OUTREACH = 004;  // Publicity gives more points than just giving money 
+        public const int INVITE = 010;    // Bringing more people helps! 
+        public const int BUROTASK = 050;  // Bureaucracy should be automated! But it is appreciated when someone covers an important spot. 
+        public const int WORKHOUR = 080;  // Spending time gives you the most points except giving away things.
+        public const int MINORGIFT = 004; // Minor gifts, that usually represents something you would not sell. Example; a screw. 10 nails, some wood, etc.
+        public const int GIFT = 100;      // Giving away a useful thing or service is at the heart of cooperation and the road to a better world. 
+        public const int TRAIN = 200;     // If you make a session for training people, you will get the highest possible score
+        // === NEGATIVE SCORES ===
+        public const int TRASH = -300;    // Giving away useless things is not good for anyone. Highly discouraged.
+        public const int ABANDON = -500;  // Leaving your post is a terrible crime! (TODO: we should have a way to ask for a timeout)
+        public const int OFFEND = -050;   // Operational faults are more important than subjective ones. (if you feel offended; we will record it; but it is not too relevant)
+        public const int GREED = -500;    // Try to sell in places not designed for that is not welcome here.
+</pre>
