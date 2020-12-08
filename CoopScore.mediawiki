@@ -13,7 +13,7 @@ To see what gives or takes score, see the article [[Economy]].
 Other "similar" social scoring systems:
 * NBR: https://copiosis.com/questions-answers/
 * Ratings: https://help.olioex.com/article/134-ratings-explained
-
+* NumeroSet: https://www.youtube.com/watch?v=62eKMsXOb_M
 
 <hr/>
 
