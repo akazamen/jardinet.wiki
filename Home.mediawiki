@@ -25,7 +25,7 @@ Jardinet is a system designed to help people control their farms and share the p
 ** [[Container]]
 
 ==Architecture==
-The idea is to have a network of independent Jardinet servers. You will be able to install the service in your own machine if you want, and the smartphone app will be able to find it.
+The idea is to have a network of independent Jardinet servers. You will be able to install the service in your own server if you want, and the smartphone app will be able to find it.
 
 <pre>
 
@@ -49,9 +49,7 @@ The idea is to have a network of independent Jardinet servers. You will be able 
 +--+--------------------+-----------------+--------+                    |
 |                                                  |                    |
 |  JARDINET CENTRAL HUB                            |                    |
-|                                                  <--------------------+
-|                                                  |
+|  Helps coordinate use cases that need            <--------------------+
+|  participation of many servers                   |
 +--------------------------------------------------+
-
-
-<pre>
+</pre>
